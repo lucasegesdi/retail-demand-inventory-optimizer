@@ -1,0 +1,27 @@
+# Entornos virtuales y paquetes
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Tests y herramientas locales
+.pytest_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Datos generados o archivos grandes
+data/processed/
+*.parquet
+*.csv
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secretos o notas privadas (si usás archivos locales)
+.env
+NOTES.md
